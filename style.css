@@ -1,0 +1,34 @@
+body {
+    background-image: url(assetes/kyoto-fuji-san-view-dxo42w3pchmqmdrn.jpg);
+    background-size: cover;
+}
+
+#inicial {
+    background-color: rgb(233, 235, 236);
+    padding: 22px;
+    border-radius: 2px;
+    text-align: center;
+    font-size: 19px;
+    margin-bottom: 0%;
+}
+
+#page {
+    font-family: cursive;
+    font-size: 21px;
+    text-align: center;
+    box-sizing: border-box;
+    margin: 48px auto;
+    margin-top: 500px;
+}
+
+img {
+    border-radius: 9%;
+}
+
+footer {
+    margin-top: 500px;
+    padding: 5px;
+    background-color: rgb(233, 235, 236);
+    border-radius: 5px;
+    text-align: center;
+}
