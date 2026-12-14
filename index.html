@@ -1,40 +1,98 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kyoto</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubra Kyoto: templos históricos, jardins, gastronomia e experiências inesquecíveis no Japão.">
+  <meta name="theme-color" content="#17231f">
+  <title>Kyoto — Tradição que inspira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="inicial">
-        <h2>Conheça Kyoto</h2>
-    </div>
-    <div id="page">
-        <h1>Descubra Kyoto: Onde a Tradição Encontra a Beleza do Presente</h1>
-        <p>Em cada esquina de Kyoto, o tempo parece desacelerar. Antiga capital imperial do Japão, essa cidade encanta com seus templos milenares,
-            <br>jardins tranquilos e ruas históricas que contam histórias de séculos passados.
-             Caminhar por Kyoto é como percorrer as páginas vivas da cultura japonesa,<br>
-            entre o aroma do chá verde, o som suave dos sinos nos templos e o colorido das cerejeiras em flor.
-        </p>
-        <p>
-            Deixe-se envolver pela atmosfera mágica do Kiyomizu-dera, explore o santuário Fushimi Inari Taisha com seus icônicos portais vermelhos,
-            <br> ou perca-se entre os bambuzais de Arashiyama,
-            <br>onde a natureza e a espiritualidade se encontram em perfeita harmonia.
-        </p>
-        <p>
-            À noite, o charme se renova. As luzes suaves de Gion, o bairro das gueixas,
-            revelam um lado misterioso e elegante da cidade — um convite para viver experiências únicas que só Kyoto pode oferecer.
-        </p>
-        <p>
-            Venha sentir o Japão em sua essência.
-        </p>
-        <p>
-            🌸 Kyoto espera por você. 🌸
-        </p>
-    </div>
-    <footer>
-        Feito por Thiago R. Silva - 2025
-    </footer>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Kyoto, página inicial"><span class="brand-mark">京</span><span>KYOTO<span class="brand-subtitle">JAPÃO • GUIA DE VIAGEM</span></span></a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#destinos">Destinos</a>
+      <a href="#cultura">Cultura</a>
+      <a href="#experiencias">Experiências</a>
+    </nav>
+    <a class="header-link" href="#planeje">Planeje sua visita <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <span class="eyebrow"><span></span> A antiga capital do Japão</span>
+        <h1 id="hero-title">Onde a tradição<br>encontra a <em>serenidade.</em></h1>
+        <p>Templos centenários, jardins silenciosos e ruas que guardam a essência da cultura japonesa. Descubra Kyoto no seu próprio ritmo.</p>
+        <a class="primary-button" href="#destinos">Explore a cidade <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-caption"><span>35°00′ N — 135°46′ E</span><span>KYOTO, JAPÃO</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="cultura">
+      <div class="section-kicker">01 / UMA CIDADE, MUITAS HISTÓRIAS</div>
+      <div class="intro-grid">
+        <h2>O passado vive<br>em cada <em>detalhe.</em></h2>
+        <div class="intro-copy">
+          <p>Antiga capital imperial, Kyoto preserva um patrimônio cultural extraordinário. Entre santuários, casas tradicionais e jardins cuidadosamente planejados, a cidade convida a desacelerar e observar.</p>
+          <p>Em cada estação, uma nova paisagem: cerejeiras na primavera, folhas avermelhadas no outono e uma atmosfera especial durante todo o ano.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="destinations section-wrap" id="destinos">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / LUGARES INESQUECÍVEIS</div><h2>Descubra os encantos <em>de Kyoto.</em></h2></div>
+        <p>Alguns lugares que fazem desta cidade um destino único.</p>
+      </div>
+      <div class="destination-grid">
+        <article class="destination-card destination-feature">
+          <img src="assetes/kyoto-fuji-san-view-dxo42w3pchmqmdrn.jpg" alt="Paisagem japonesa com o Monte Fuji ao fundo" loading="lazy">
+          <div class="card-overlay"><span class="card-number">01</span><div><h3>Paisagens do Japão</h3><p>Natureza e contemplação</p></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?auto=format&fit=crop&w=1000&q=85" alt="Caminho de portais torii vermelhos em Fushimi Inari" loading="lazy">
+          <div class="card-overlay"><span class="card-number">02</span><div><h3>Fushimi Inari</h3><p>O caminho dos mil torii</p></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=85" alt="Rua tradicional japonesa em Kyoto" loading="lazy">
+          <div class="card-overlay"><span class="card-number">03</span><div><h3>Gion</h3><p>Tradição nas ruas históricas</p></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+        </article>
+        <article class="destination-card">
+          <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=1000&q=85" alt="Floresta de bambu no Japão" loading="lazy">
+          <div class="card-overlay"><span class="card-number">04</span><div><h3>Arashiyama</h3><p>Um refúgio entre bambuzais</p></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience" id="experiencias">
+      <div class="experience-image" role="img" aria-label="Arquitetura tradicional japonesa cercada por natureza"></div>
+      <div class="experience-content">
+        <div class="section-kicker">03 / MAIS DO QUE UM DESTINO</div>
+        <h2>Viva Kyoto.<br><em>Sinta a cultura.</em></h2>
+        <p>Experimente uma cerimônia do chá, conheça a culinária local, visite templos históricos e caminhe sem pressa por bairros tradicionais. As melhores lembranças muitas vezes estão nos pequenos momentos.</p>
+        <a class="text-link" href="#planeje">Comece a planejar <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="closing section-wrap" id="planeje">
+      <span class="closing-symbol" aria-hidden="true">京</span>
+      <div class="section-kicker">ATÉ SUA PRÓXIMA DESCOBERTA</div>
+      <h2>Kyoto espera por <em>você.</em></h2>
+      <p>Uma viagem pela história, pela beleza e pela alma do Japão.</p>
+      <a class="primary-button dark-button" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#inicio">KYOTO<span> — GUIA DE VIAGEM</span></a>
+    <p>Projeto desenvolvido por Thiago R. Silva · 2025</p>
+    <a href="#inicio">Voltar ao topo ↑</a>
+  </footer>
 </body>
 </html>
